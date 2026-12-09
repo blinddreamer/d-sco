@@ -1,5 +1,6 @@
 (function () {
-  fetch("https://zkillboard.com/api/stats/corporationID/98519746/")
+  // zKill 302s the bare stats URL here without a CORS header, so browsers block it
+  fetch("https://zkillboard.com/api/stats/corporationID/98519746/kills/")
     .then(function (res) {
       if (!res.ok) throw new Error(res.status);
       return res.json();
